@@ -108,7 +108,7 @@ LANGUAGE_CODE = 'es-us'
 TIME_ZONE = 'America/Santiago'
 
 USE_I18N = True
-
+USE_L10N = True
 USE_TZ = True
 
 LOGIN_URL = '/login/'
@@ -125,3 +125,5 @@ MEDIA_ROOT = BASE_DIR / "media"
 import os
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'appcanela/static')]
+
+EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
